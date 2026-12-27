@@ -1,0 +1,3 @@
+interface:
+  display_name: "极简中文学术写作"
+  short_description: "逐段逐句检查中文论文的逻辑与衔接，精简术语和解释性标点"
